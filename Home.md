@@ -1,5 +1,5 @@
 Welcome to the gr-uwspr wiki!
 
-[Coarse Frame Search Using the Frequency Domain Representation](https://github.com/michelbarbeau/gr-uwspr/blob/master/docs/coarsesearch.html)
+[Coarse Frame Search Using the Frequency Domain Representation](https://github.com/michelbarbeau/gr-uwspr/blob/master/docs/coarsesearch.pdf)
 
 Last update: December 30, 2018
