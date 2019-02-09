@@ -2,9 +2,11 @@
 
 Here are sources of information about this project.
 
-**MATLAB Live Script**
+**MATLAB Live Scripts**
 
 [Coarse Frame Search Using the Frequency Domain Representation](https://github.com/michelbarbeau/gr-uwspr/blob/master/docs/coarsesearch.pdf)
+
+[Normalized Trajectories](https://github.com/michelbarbeau/gr-uwspr/blob/master/docs/normalizer.pdf)
 
 **Papers:**
 
@@ -20,4 +22,4 @@ Abdel-Mehsen Ahmad, Michel Barbeau, Joaquin Garcia-Alfaro, Jamil Kassem, Evangel
 
 Michel Barbeau, <a href="https://pubs.gnuradio.org/index.php/grcon/article/view/20"> Weak Signal Underwater Communications in the Ultra Low Frequency Band</a>, Proceedings of the GNU Radio Conference, September 2017.
 
-**Last update: December 30, 2018**
+**Last update: February 9, 2019**
